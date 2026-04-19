@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Mia 🌷</title>
+<style>
+    body {
+        margin: 0;
+        background: black;
+        overflow: hidden;
+        font-family: 'Segoe UI', sans-serif;
+        color: pink;
+    }
+
+    .container {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 28px;
+        text-align: center;
+        color: pink;
+        animation: fadeIn 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0.4; }
+        to { opacity: 1; }
+    }
+
+    .tulip {
+        position: absolute;
+        bottom: -100px;
+        width: 20px;
+        height: 100px;
+        background: green;
+        animation: grow 6s infinite ease-in-out;
+    }
+
+    .flower {
+        position: absolute;
+        top: -30px;
+        left: -15px;
+        width: 50px;
+        height: 50px;
+        background: pink;
+        border-radius: 50% 50% 40% 40%;
+    }
+
+    @keyframes grow {
+        0% {
+            transform: translateY(100px) scale(0.5);
+            opacity: 0;
+        }
+        50% {
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-500px) scale(1);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>I love you, Mia.<br>Always, in all ways 💗</h1>
+</div>
+
+<!-- Tulips -->
+<div class="tulip" style="left: 20%; animation-delay: 0s;">
+    <div class="flower"></div>
+</div>
+
+<div class="tulip" style="left: 40%; animation-delay: 2s;">
+    <div class="flower"></div>
+</div>
+
+<div class="tulip" style="left: 60%; animation-delay: 4s;">
+    <div class="flower"></div>
+</div>
+
+<div class="tulip" style="left: 80%; animation-delay: 1s;">
+    <div class="flower"></div>
+</div>
+
+</body>
+</html>
